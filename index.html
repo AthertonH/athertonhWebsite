@@ -4,31 +4,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <title>Harrison Atherton</title>
+  <meta name="description" content="Harrison Atherton is a data analyst in Las Vegas working in business intelligence and enterprise analytics." />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="./images/logo.ico" type="image/x-icon" />
   <script src="https://unpkg.com/feather-icons@4.10.0/dist/feather.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
-  <script src="https://kit.fontawesome.com/ba57058827.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://unpkg.com/charts.css/dist/charts.min.css">
 </head>
 
 <body>
   <div class="container">
-    <!-- Navigation -->
-    <div class="group-0">
-      <a href="./" class="portfolio_item">
-        <i data-feather="home"></i><span>Home</span>
-      </a>
-      <a href="./portfolio" class="portfolio_item">
-        <i data-feather="bar-chart-2"></i><span>Portfolio</span>
-      </a>
-      <a href="cv.pdf" download class="portfolio_item">
-        <i data-feather="download"></i><span>Resume</span>
-      </a>
-    </div>
-    <!-- Profile -->
+    <nav class="group-0">
+      <div class="nav_links">
+        <a href="./" class="portfolio_item">Home</a>
+        <a href="./portfolio" class="portfolio_item">Portfolio</a>
+        <a href="./resume" class="portfolio_item">Resume</a>
+      </div>
+    </nav>
     <div class="profile">
       <div class="profile_container">
         <div class="profile_profileImg">
@@ -39,187 +30,85 @@
             <span class="profile_name_firstName">Harrison</span>
             <span class="profile_name_lastName">Atherton</span>
           </h1>
-          <p class="profile_title">Software Engineer & Aspiring Data Scientist</p>
+          <p class="profile_title">Data Analyst and Aspiring Data Engineer</p>
           <p class="description">
-            Aspiring Data Scientist with a solid background in data analytics, software engineering, and business
-            intelligence.
-            Skilled in SQL, Tableau, Power BI, and IBM Cognos Analytics, with hands-on experience building dashboards,
-            writing queries, and delivering actionable insights. <br><br>
-            I bring a strong analytical mindset, clear communication skills, and a foundation in customer service that
-            helps translate
-            complex data into meaningful solutions. Currently gaining real-world experience in enterprise analytics
-            while working toward
-            a career in data science, with a focus on statistical analysis, machine learning, and predictive modeling.
+            Data Analyst with a background in software engineering and business intelligence. Skilled in SQL, Tableau,
+            SSRS, Power BI, and IBM Cognos Analytics, with hands-on experience building dashboards, writing queries, and
+            delivering actionable insights.
+          </p>
+          <p class="description">
+            Strong analytical mindset, clear communication, and a customer service foundation that translates complex
+            data into meaningful solutions. Currently building enterprise analytics experience at The Venetian Resort
+            Las Vegas, with a focus on reporting automation and data pipelines.
           </p>
         </div>
       </div>
-
-      <!-- Bar Chart -->
-      <br><br>
-      <div id="custom-effect">
-        <table class="charts-css column show-labels show-primary-axis show-data-axes show-3d">
-          <caption>My Skills Chart</caption>
-          <thead>
-            <tr>
-              <th scope="col">Skill</th>
-              <th scope="col">Proficiency</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Cognos</th>
-              <td style="--size: 0.1;">10%</td>
-            </tr>
-            <tr>
-              <th scope="row">Power BI</th>
-              <td style="--size: 0.1;">10%</td>
-            </tr>
-            <tr>
-              <th scope="row">SQL</th>
-              <td style="--size: 0.3;">30%</td>
-            </tr>
-            <tr>
-              <th scope="row">Tableau</th>
-              <td style="--size: 0.5;">50%</td>
-            </tr>
-            <tr>
-              <th scope="row">Nulls Handled</th>
-              <td style="--size: 1;">100%</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="workflow">
+        <h3 class="title">Approach</h3>
+        <ol class="pipeline">
+          <li class="stage">
+            <h4 class="item_title">Discovery</h4>
+            <p class="description">Partner with departments across the business to understand operations and confirm the right data is being sourced.</p>
+          </li>
+          <li class="stage">
+            <h4 class="item_title">Extract</h4>
+            <p class="description">Pull data from databases, APIs, and warehouses.</p>
+            <p class="stage_tools">SQL, BigQuery</p>
+          </li>
+          <li class="stage">
+            <h4 class="item_title">Transform</h4>
+            <p class="description">Clean, join, and shape data for analysis.</p>
+            <p class="stage_tools">SQL, Python, R</p>
+          </li>
+          <li class="stage">
+            <h4 class="item_title">Deliver</h4>
+            <p class="description">Publish reports and dashboards for stakeholders.</p>
+            <p class="stage_tools">Tableau, SSRS</p>
+          </li>
+        </ol>
       </div>
     </div>
-
-    <!-- Skills & Education -->
     <div class="group-1">
       <div class="skills">
         <h3 class="title">Expertise</h3>
-        <p class="description">
-          • C++, C, C#, Python, Java, Kotlin, HTML, CSS, SQL, R<br><br>
-          • Tableau, Power BI, Cognos, Microsoft, SQL Server Management Studio, Jetpack Compose,
-          Firebase, Git/GitHub, Android Studio, VS Code, CLion, PyCharm
-        </p>
+        <ul class="description bullets">
+          <li>C++, C, Python, HTML, CSS, SQL, R</li>
+          <li>Tableau, BigQuery</li>
+        </ul>
       </div>
 
 
-      <div class="ref">
-        <h3 class="title">References</h3>
-        <div class="ref_item">
-          <h4 class="ref_name">Salma Rais-Rohani</h4>
-          <p class="description">
-            Enterprise Analytics Leader<br />
-            The Venetian Resort Las Vegas<br />
-            Las Vegas, NV 89109<br />
-            <a href="https://www.linkedin.com/in/salmarais/" target="_blank" rel="noopener noreferrer"
-              style="color: #007BFF;">LinkedIn</a><br />
-            Phone: <a href="tel:+19257858396" class="phone-link"></a><br />
-            Email: <a href="" class="phone-link"></a><br /><br />
-            Salma Rais-Rohani is an accomplished information Systems leader with over 15 years of experience in
-            enterprise analytics, data integration, and system re-engineering.
-            <br><br>
-            As my mentor during my time at The Venetian Resorts Las Vegas, Salma provided invaluable guidance and
-            support.
-            Her leadership in cross-functional collaboration, data governance, and business intelligence helped shape my
-            approach to solving complex data challenges and delivering meaningful insights.
-          </p>
+      <div class="projects">
+        <h3 class="title">Projects</h3>
+        <div class="project_item">
+          <h4 class="project_title">AMEX Redemption Tracking</h4>
+          <ul class="description bullets">
+            <li>Track AMEX offer redemptions, giving stakeholders visibility into when offers were redeemed and the revenue generated</li>
+            <li>Consolidated six redemption queries into a single variable-driven T-SQL script</li>
+            <li>Delivered through SSRS reporting</li>
+          </ul>
         </div>
-        <div class="ref_item">
-          <h4 class="ref_name">Keith Brannock</h4>
-          <p class="description">
-            Manager of Corporate Operations<br />
-            Domino's<br />
-            Las Vegas, NV 89141<br />
-            Phone: <a href="tel:+19257858396" class="phone-link">(925) 785-8396</a><br />
-            Email: <a href="mailto:keith.brannock@dominos.com"
-              class="phone-link">keith.brannock@dominos.com</a><br /><br />
-            Keith Brannock was my Manager of Corporate Operations at Domino's while I pursued my degree at UNLV. Over
-            the years, we developed a strong professional relationship and collaborated closely on numerous initiatives.
-          </p>
+        <div class="project_item">
+          <h4 class="project_title">Cocktail Server Efficiency</h4>
+          <ul class="description bullets">
+            <li>Analyzed machine pulls by casino floor zone to measure cocktail server efficiency</li>
+            <li>Benchmarked each server against the aggregate of other servers in the same zone on the same day of week</li>
+          </ul>
         </div>
-
-        <div class="ref_item">
-          <h4 class="ref_name">Michael Holdmann</h4>
-          <p class="description">
-            Chief Executive Officer<br />
-            PraSaga<br />
-            Virtual<br />
-            Phone: <a href="tel:+19257858396" class="phone-link">(775) 830-9755</a><br />
-            Email: <a href="mailto:michael@prasaga.com" class="phone-link">michael@prasaga.com</a><br /><br />
-            Michael Holdmann, a UNLV alumnus, served as both CEO and mentor during my time at PraSaga. He guided my
-            exploration of Web3 and supported my growth while I contributed to expanding the company’s presence on
-            platforms such as X, Telegram, and Discord.
-          </p>
+        <div class="project_item">
+          <h4 class="project_title">Rewards vs. CRM Retention</h4>
+          <ul class="description bullets">
+            <li>Compared Venetian Rewards and CRM data to measure member retention rates</li>
+            <li>Identified crossover between the two programs to optimize casino theoretical</li>
+            <li>Identified top members for win-back efforts</li>
+          </ul>
         </div>
-
-        <div class="ref_item">
-          <h4 class="ref_name">Hoa Nguyen</h4>
-          <p class="description">
-            General Manager<br />
-            Shell<br />
-            Norco, CA 92860<br />
-            Phone: <a href="tel:+19257858396" class="phone-link">(951) 809-6013</a><br /><br />
-            Hoa Nguyen was my manager at Shell and later became a trusted mentor and close friend. He played a key role
-            in my early professional development, and together we cultivated a supportive and high-performing work
-            environment.
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <!-- Experience & Certification -->
-    <div class="group-2">
-
-      <div class="edu">
-        <h3 class="title">Education</h3>
-        <div class="edu_item">
-          <p class="item_preTitle">2022 - Present</p>
-          <h4 class="item_title">Bachelor of Science in Computer Science</h4>
-          <p class="item_subtitle">University of Nevada, Las Vegas</p>
-        </div>
-      </div>
-
-      <div class="experience">
-        <h3 class="title">Experience</h3>
-
-        <div class="exp_item">
-          <p class="item_preTitle">May 2025 - July 2025</p>
-          <h4 class="item_title">The Venetian Resort Las Vegas</h4>
-          <p class="item_subtitle">Enterprise Analyst</p>
-          <p class="description">
-            • Migrated dashboards from Power BI to Tableau to streamline reporting within a unified analytics
-            ecosystem<br />
-            • Utilized SQL to query and analyze large datasets, ensuring data accuracy and integrity across
-            reports<br />
-            • Created and maintained weekly executive reports to deliver timely insights to stakeholders with precision
-            and consistency<br />
-            • Wrote standard operating procedures (SOPs) and documented workflows while shadowing Cognos experts to
-            enhance team knowledge <br />
-            • Adhered to company-wide dashboard design guidelines to maintain visual consistency and professionalism
-            across reports <br />
-            • Gained deep insight into casino operations and enterprise analytics through hands-on project work and
-            interdepartmental collaboration
-          </p>
-        </div>
-        <div class="exp_item">
-          <p class="item_preTitle">2018 - Present</p>
-          <h4 class="item_title">Domino's</h4>
-          <p class="item_subtitle">Delivery Expert</p>
-          <p class="description">
-            • Delivered orders efficiently with high customer satisfaction<br />
-            • Trained new staff and improved delivery workflows<br />
-            • Resolved issues and maintained positive customer relations
-          </p>
-        </div>
-        <div class="exp_item">
-          <p class="item_preTitle">May 2025 - April 2025</p>
-          <h4 class="item_title">PraSaga</h4>
-          <p class="item_subtitle">Web3 Community Manager</p>
-          <p class="description">
-            • Engaged Web3 communities via X, Telegram, and Discord<br />
-            • Created and scheduled multimedia content and announcements<br />
-            • Assisted in planning and promoting community events
-          </p>
+        <div class="project_item">
+          <h4 class="project_title">Theater Performance Forecasting</h4>
+          <ul class="description bullets">
+            <li>Analyzed the performance of entertainment theaters</li>
+            <li>Produced a forward-looking view of expected ticket sales</li>
+          </ul>
         </div>
       </div>
 
@@ -237,15 +126,70 @@
       </div>
     </div>
 
-    <!-- Contact & Socials -->
+    <div class="group-2">
+
+      <div class="edu">
+        <h3 class="title">Education</h3>
+        <div class="edu_item">
+          <p class="item_preTitle">2022 - 2025</p>
+          <h4 class="item_title">Bachelor of Science in Computer Science</h4>
+          <p class="item_subtitle">University of Nevada, Las Vegas</p>
+        </div>
+      </div>
+
+      <div class="experience">
+        <h3 class="title">Experience</h3>
+
+        <div class="exp_item">
+          <h4 class="item_title">The Venetian Resort Las Vegas</h4>
+          <div class="role">
+            <p class="item_preTitle">Feb 2026 - Present</p>
+            <p class="item_subtitle">Analyst, Business Intelligence</p>
+            <p class="description">
+              Maintain and troubleshoot reports built in Python, Tableau, and SSRS, and audit SSRS reports through APIs
+              before they reach stakeholders. Support Tableau administration and use Claude to build dashboards and
+              workflows faster as Tableau web apps, learning how enterprise reporting is structured and delivered.
+            </p>
+          </div>
+          <div class="role">
+            <p class="item_preTitle">Aug 2025 - Feb 2026</p>
+            <p class="item_subtitle">Data Scientist, Enterprise Analytics (Internship)</p>
+            <p class="description">
+              Built automated pipelines and dashboards that let stakeholders track model accuracy in real time, and
+              wrote Python scripts to automate loading large datasets into on-premises databases. Designed an address
+              validation solution on the Google Address Validation REST API and BigQuery, then worked with the Data
+              Engineering team to put it into production and eliminate manual verification.
+            </p>
+          </div>
+          <div class="role">
+            <p class="item_preTitle">May 2025 - Aug 2025</p>
+            <p class="item_subtitle">Analyst, Business Intelligence (Internship)</p>
+            <p class="description">
+              Migrated dashboards from Power BI to Tableau, analyzed large datasets in SQL, and produced weekly executive
+              reports in line with company dashboard design guidelines. Gained deep insight into casino operations and
+              enterprise analytics through project work and collaboration across departments.
+            </p>
+          </div>
+        </div>
+        <div class="exp_item">
+          <p class="item_preTitle">May 2025 - April 2025</p>
+          <h4 class="item_title">PraSaga</h4>
+          <p class="item_subtitle">Web3 Community Manager</p>
+          <p class="description">
+            Engaged Web3 communities on X, Telegram, and Discord, created and scheduled multimedia content and
+            announcements, and helped plan and promote community events.
+          </p>
+        </div>
+      </div>
+
+    </div>
     <hr />
     <div class="group-3">
       <div class="contact">
         <h3 class="title">Contact</h3>
         <div class="contact_info">
           <p class="description">Las Vegas, Nevada</p>
-          <p class="description">(951) 454-5593</p>
-          <p class="description">atherh1@unlv.nevada.edu</p>
+          <p class="description">athertonharrison@gmail.com</p>
         </div>
       </div>
 
@@ -269,15 +213,7 @@
     </div>
   </div>
 
-  <script>
-    $(document).ready(function () {
-      feather.replace();
-      $("button").click(function () {
-        $(".alert").html('<i data-feather="activity"></i>');
-        feather.replace();
-      });
-    });
-  </script>
+  <script>feather.replace();</script>
 </body>
 
 </html>
