@@ -686,22 +686,3 @@ a:focus-visible {
 .exp_item + .exp_item {
     margin-top: 3.2rem;
 }
-
-.bg_canvas {
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 0;
-    pointer-events: none;
-}
-
-.container {
-    position: relative;
-    z-index: 1;
-}
-
-@media print {
-    .bg_canvas {
-        display: none;
-    }
-}
