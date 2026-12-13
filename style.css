@@ -698,3 +698,195 @@ a:focus-visible {
 .hero_links {
     margin-top: 1.6rem;
 }
+
+.view_toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: 2.4rem;
+    font-size: 1.3rem;
+}
+
+.view_label {
+    color: rgba(255, 255, 255, 0.65);
+    margin-right: 0.4rem;
+}
+
+.view_btn {
+    font: inherit;
+    color: rgba(255, 255, 255, 0.75);
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 4px;
+    padding: 0.2rem 1rem;
+    cursor: pointer;
+}
+
+.view_btn[aria-pressed="true"] {
+    color: #ffffff;
+    background: rgba(106, 147, 194, 0.35);
+    border-color: var(--primary-color);
+}
+
+.view_btn:focus-visible,
+.sql_tab:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.view_sql .group-1,
+.view_sql .group-2 {
+    display: none;
+}
+
+.sql_view {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    min-width: 0;
+}
+
+.sql_view[hidden] {
+    display: none;
+}
+
+.sql_intro {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.sql_editor {
+    background: #0f1720;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 8px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.sql_bar {
+    padding: 0.8rem 1.4rem;
+    background: #17212d;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.sql_code {
+    margin: 0;
+    padding: 1.4rem;
+    overflow-x: auto;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1.4rem;
+    line-height: 1.75;
+    color: #e6edf3;
+}
+
+.sql_k {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.sql_t {
+    color: #8fb3d9;
+}
+
+.sql_s {
+    color: #d7a86e;
+}
+
+.sql_tabs {
+    display: flex;
+    flex-wrap: wrap;
+    background: #17212d;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sql_tab {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.65);
+    background: transparent;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    padding: 0.9rem 1.4rem;
+    cursor: pointer;
+}
+
+.sql_tab.on {
+    color: #ffffff;
+    background: #0f1720;
+    border-bottom-color: var(--primary-color);
+}
+
+.sql_scroll {
+    overflow-x: auto;
+}
+
+.sql_grid {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 1.25rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+.sql_grid th {
+    text-align: left;
+    padding: 0.8rem 1.2rem;
+    background: #17212d;
+    color: #8fb3d9;
+    font-weight: 500;
+    white-space: nowrap;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.sql_grid td {
+    padding: 0.8rem 1.2rem;
+    vertical-align: top;
+    color: #e6edf3;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    min-width: 12rem;
+    max-width: 48rem;
+}
+
+.sql_grid td.sql_rn,
+.sql_grid th.sql_rn {
+    min-width: 0;
+    width: 3.4rem;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.sql_grid td.sql_null {
+    color: rgba(255, 255, 255, 0.4);
+    font-style: italic;
+}
+
+.sql_msg {
+    padding: 0.9rem 1.4rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+@media print {
+    .view_toggle,
+    .sql_view {
+        display: none;
+    }
+}
+
+.sql_grid td:nth-child(2) {
+    white-space: nowrap;
+}
+
+@media only screen and (max-width: 768px) {
+    .sql_grid {
+        min-width: 90rem;
+    }
+
+    .view_toggle {
+        margin-left: 0;
+    }
+}
